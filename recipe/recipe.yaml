@@ -1,6 +1,6 @@
 context:
   name: microsoft-kiota-serialization-json
-  version: "1.19.0"
+  version: "1.19.1"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/microsoft_kiota_serialization_json-${{ version }}.tar.gz
-  sha256: e9410625e84afd43156625ad821bdac7de096651f92909fdacc39f2486503ca6
+  sha256: be9259ebd459edf5890e8a0c94b3aed1d6f583716d3887e548af14028e1e3f95
 
 build:
   noarch: python
